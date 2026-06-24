@@ -7,6 +7,7 @@ body
     display: flex;
     justify-content: center;
     flex-direction: column;
+    font-family: sans-serif;
 }
 .head
 {
@@ -63,8 +64,90 @@ body
     height: 50px;
     background-color: #35AFBF;
     border: none;
-    border: 1px solid #35AFBF;
+    border: 1px solid;
     border-radius: 10px;
     color: white;
     margin-right: 10px;
+}
+.text1
+{
+    width: 90%;
+    height: 550px;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+}
+.make
+{
+    width: 553px;
+    height: 192px;
+}
+.make p
+{
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 125%;
+}
+.make span
+{
+    color: #35AFBF;
+}
+.mak
+{
+    color: #707273;
+    width: 500px;
+    height: 68px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 160%;
+    margin-top: 40px;
+}
+.text1 button
+{
+    color: white;
+    background-color: #35AFBF;
+    width: 190px;
+    height: 62px;
+    border: none;
+    border: solid 1px;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.pic
+{
+    width: 735px;
+    height: 550px;
+    background-image: url(/image\ background.png);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    position: absolute;
+    left: 45%;
+    top: 140px;
+}
+.pic img
+{
+    position: absolute;
+    top: 5px;
+}
+.ic
+{
+    left: 100px;
+    margin-top: -10px;
+}
+.ic1
+{
+    left: 610px;
+    margin-top: 60px;
+}
+.ic2
+{
+    left: 60px;
+    margin-top: 440px;
+}
+.ic3
+{
+    left: 598px;
+    margin-top: 420px;
 }
