@@ -22,6 +22,7 @@ body
     top: 0px;
     border: solid 2px whitesmoke;
     border-radius: 10px;
+    z-index: 3;
 }
 .logo
 {
@@ -150,4 +151,163 @@ body
 {
     left: 598px;
     margin-top: 420px;
+}
+.section3
+{
+    width: 90%;
+    height: 630px;
+    left: 80px;
+    top: 550px;
+    position: absolute;
+}
+.podsec
+{
+    width: 597px;
+    height: 150px;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 30px;
+}
+.we
+{
+    text-align: center;
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 100%;
+    color: #252626;
+}
+.help
+{
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    color: #707273;
+}
+.sec3cards
+{
+    width: 1220px;
+    height: 270px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.s3card1
+{
+    width: 270px;
+    height: 270px;
+    background-image: url(/background-card.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.web
+{
+    font-weight: 600;
+    font-size: 23px;
+    line-height: 150%;
+    color: #252626;
+    margin-top: 20px;
+}
+.power
+{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    color: #707273;
+    text-align: center;
+    margin-top: 10px;
+}
+.s3card2
+{
+    width: 270px;
+    height: 270px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.web
+{
+    font-weight: 600;
+    font-size: 23px;
+    line-height: 150%;
+    color: #252626;
+    margin-top: 20px;
+}
+.power
+{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    color: #707273;
+    text-align: center;
+    margin-top: 10px;
+}
+.s3card3
+{
+    width: 270px;
+    height: 270px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.web
+{
+    font-weight: 600;
+    font-size: 23px;
+    line-height: 150%;
+    color: #252626;
+    margin-top: 20px;
+}
+.power
+{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    color: #707273;
+    text-align: center;
+    margin-top: 10px;
+}
+.s3card4
+{
+    width: 270px;
+    height: 270px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.web
+{
+    font-weight: 600;
+    font-size: 23px;
+    line-height: 150%;
+    color: #252626;
+    margin-top: 20px;
+}
+.power
+{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    color: #707273;
+    text-align: center;
+    margin-top: 10px;
 }
