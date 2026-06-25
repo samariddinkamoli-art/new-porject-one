@@ -23,7 +23,7 @@ body
     border: solid 2px whitesmoke;
     border-radius: 10px;
     z-index: 3;
-    background-color: rgba(245, 245, 245, 0.593);
+    background-color: rgba(236, 236, 236, 0.872);
 }
 .logo
 {
@@ -314,8 +314,9 @@ body
 }
 .prefooter
 {
-    width: 100%;
+    width: 95%;
     height: 550px;
+    margin: auto;
     background-image: url(/Background.png);
     margin-top: 415px;
     background-repeat: no-repeat;
@@ -347,4 +348,116 @@ body
 .podprefooter img
 {
     padding-top: 40px;
+}
+.footer
+{
+    width: 95%;
+    height: 560px;
+    margin: auto;
+    background-color: #2C353E;
+    margin-top: -2px;
+}
+.podfooter
+{
+    width: 80%;
+    height: 80%;
+    margin: auto;
+    margin-top: 5%;
+}
+.footcards
+{
+    width: 95%;
+    height: 220px;
+    display: flex;
+    justify-content: space-between;
+}
+.fcard1
+{
+    width: 210px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.free,
+.pi
+{
+    color: white;
+}
+.pi
+{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+}
+.fcard1 span
+{
+    font-weight: 400;
+    font-size: 38px;
+    line-height: 100%;
+}
+.fcard1
+{
+    color: #ffffffbe;
+    font-weight: 400;
+    font-size: 16px;
+}
+.free
+{
+    font-weight: 600;
+    font-size: 21px;
+    line-height: 120%;
+}
+.button
+{
+    width: 89%;
+    height: 50px;
+    padding-top: 20px;
+    background-color: yellowgreen;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 50px;
+    background: fixed;
+}
+.button button
+{
+    width: 140px;
+    height: 50px;
+    border: none;
+    border: solid 1px grey;
+    border-radius: 12px;
+    color: #FFFFFF4D;
+    background-color: transparent;
+    color: white;
+}
+.lin
+{
+    width: 97%;
+    border-bottom:1px solid #4B4B4B;
+}
+.hom
+{
+    width: 97%;
+    height: 26px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    
+}
+.hom1
+{
+    display: flex;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    gap: 35px;
+}
+.pipi
+{
+    margin-top: 20px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 120%;
+    color: #ffffff69;
 }
